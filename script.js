@@ -41,7 +41,7 @@ function toggleFaq(btn) {
 // give the <form> an action + method="post" and have this return true to submit.
 function gateGuide(form) {
   if (!form.checkValidity()) { form.reportValidity(); return false; }
-  window.open('guide-selling-your-practice.html', '_blank');
+  window.open('physicians-guide.html', '_blank');
   return false;
 }
 
