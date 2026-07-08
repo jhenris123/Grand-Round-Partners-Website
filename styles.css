@@ -153,6 +153,22 @@ section { padding: 100px 6%; }
 .center .section-sub { margin-left: auto; margin-right: auto; }
 .wrap-narrow { max-width: 760px; }
 
+/* ── Brand name story ── */
+.name-story { max-width: 800px; margin: 0 auto; text-align: center; }
+.name-story .rounds-mark { color: var(--gold); margin: 0 auto 1.4rem; width: 54px; height: 54px; }
+.name-story .rounds-mark svg { width: 100%; height: 100%; display: block; }
+.name-story-lead {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.15rem, 2.2vw, 1.4rem);
+  font-style: italic;
+  line-height: 1.55;
+  color: var(--dark);
+  max-width: 720px;
+  margin: 0 auto 1.2rem;
+}
+.name-story p { color: var(--text); font-size: 1.02rem; line-height: 1.8; max-width: 700px; margin: 0 auto; }
+.name-story .rule-center { width: 60px; height: 4px; background: var(--gold); border-radius: 2px; margin: 1.6rem auto 0; }
+
 /* ── BUTTONS ── */
 .btn-primary {
   display: inline-flex;
